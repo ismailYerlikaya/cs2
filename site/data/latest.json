@@ -2,25 +2,25 @@
   "schema_version": 1,
   "status": "partial",
   "currency": "TRY",
-  "checked_at": "2026-12-04T07:51:01.789900+00:00",
-  "previous_checked_at": "2026-12-03T11:24:43.917897+00:00",
+  "checked_at": "2026-12-04T16:56:01.809643+00:00",
+  "previous_checked_at": "2026-12-04T07:51:01.789900+00:00",
   "price_source": "CSROI.com · Steam son 24 saat fiyatı",
-  "interval_hours": 20.44,
+  "interval_hours": 9.08,
   "fx": {
     "source": "TCMB döviz satış",
-    "date": "2026-12-03",
-    "usd_try": 50.8851
+    "date": "2026-12-04",
+    "usd_try": 50.8999
   },
-  "total_value": 14398.93,
-  "previous_total_value": 14375.83,
-  "change_value": 23.1,
-  "change_percent": 0.16,
+  "total_value": 14391.22,
+  "previous_total_value": 14398.93,
+  "change_value": -7.71,
+  "change_percent": -0.05,
   "change_excluded_items": 0,
   "complete": false,
   "missing_prices": 0,
   "unavailable_assets": 1,
   "estimated_items": 73,
-  "estimated_value": 6693.6,
+  "estimated_value": 6712.02,
   "price_bases": {
     "csroi": 97,
     "skinport": 72,
@@ -41,16 +41,16 @@
       "display_name": "AK-47 | Ice Coaled",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwlcK3wiFO0POlPPNSI_-UGm-Zz-llj-xsSyCmmFMi5GrcwtivdnnCOgd2DsNxTeIJuxbqk9XuN-_i5gKI3d1BxH35iy1P8G81tKMOXOY4",
-      "price_usd": 4.27,
+      "price_usd": 4.31,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 222.25,
-      "current_price": 217.28,
-      "change_percent": -2.24,
+      "previous_price": 217.28,
+      "current_price": 219.38,
+      "change_percent": 0.97,
       "alarm": null,
-      "total_value": 217.28
+      "total_value": 219.38
     },
     {
       "market_hash_name": "AK-47 | Midnight Laminate (Field-Tested)",
@@ -62,11 +62,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 128.67,
-      "current_price": 126.7,
-      "change_percent": -1.53,
+      "previous_price": 126.7,
+      "current_price": 126.74,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 126.7
+      "total_value": 126.74
     },
     {
       "market_hash_name": "AK-47 | Olive Polycam (Minimal Wear)",
@@ -78,10 +78,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 7.12,
+      "previous_price": 6.62,
       "current_price": 6.62,
-      "change_percent": -7.02,
-      "alarm": "📉 Düşüş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 6.62
     },
     {
@@ -94,43 +94,43 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 17.29,
-      "current_price": 16.28,
-      "change_percent": -5.84,
-      "alarm": "📉 Düşüş",
-      "total_value": 16.28
+      "previous_price": 16.28,
+      "current_price": 16.29,
+      "change_percent": 0.06,
+      "alarm": null,
+      "total_value": 16.29
     },
     {
       "market_hash_name": "AWP | Duality (Field-Tested)",
       "display_name": "AWP | Duality",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6hkLfKcMXSewOVzj-xsSyCmmFN0tzvcnor9IC7CP1BxDpVyEO9Zt0Swx4bvP-7ktQfZj4kTn3n2hi8b8G81tHGU9aNy",
-      "price_usd": 2.88,
+      "price_usd": 2.89,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 143.93,
-      "current_price": 146.55,
-      "change_percent": 1.82,
+      "previous_price": 146.55,
+      "current_price": 147.1,
+      "change_percent": 0.38,
       "alarm": null,
-      "total_value": 146.55
+      "total_value": 147.1
     },
     {
       "market_hash_name": "AWP | Duality (Well-Worn)",
       "display_name": "AWP | Duality",
       "quantity": 3,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf-jFk7uW-V6hkLfKcMXSewOVzj-xsSyCmmFN0tzvcnor9IC7CP1BxDpVyEO9Zt0Swx4bvP-7ktQfZj4kTn3n2hi8b8G81tHGU9aNy",
-      "price_usd": 2.81,
+      "price_usd": 2.88,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 146.47,
-      "current_price": 142.99,
-      "change_percent": -2.38,
+      "previous_price": 142.99,
+      "current_price": 146.59,
+      "change_percent": 2.52,
       "alarm": null,
-      "total_value": 428.97
+      "total_value": 439.77
     },
     {
       "market_hash_name": "CZ75-Auto | Copper Fiber (Factory New)",
@@ -142,9 +142,9 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 12.71,
+      "previous_price": 13.23,
       "current_price": 13.23,
-      "change_percent": 4.09,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 52.92
     },
@@ -174,9 +174,9 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 9.66,
+      "previous_price": 9.67,
       "current_price": 9.67,
-      "change_percent": 0.1,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 9.67
     },
@@ -190,10 +190,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 3.56,
+      "previous_price": 4.07,
       "current_price": 4.07,
-      "change_percent": 14.33,
-      "alarm": "🔥 Fiyat alarmı",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 28.49
     },
     {
@@ -206,11 +206,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 30.52,
-      "current_price": 31.55,
-      "change_percent": 3.37,
+      "previous_price": 31.55,
+      "current_price": 31.56,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 31.55
+      "total_value": 31.56
     },
     {
       "market_hash_name": "Charm | Lil' Ava",
@@ -222,9 +222,9 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 6.1,
+      "previous_price": 6.11,
       "current_price": 6.11,
-      "change_percent": 0.16,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 140.53
     },
@@ -238,10 +238,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 12.21,
+      "previous_price": 13.74,
       "current_price": 13.74,
-      "change_percent": 12.53,
-      "alarm": "🔥 Fiyat alarmı",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 27.48
     },
     {
@@ -254,11 +254,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 16.27,
-      "current_price": 15.77,
-      "change_percent": -3.07,
+      "previous_price": 15.77,
+      "current_price": 15.78,
+      "change_percent": 0.06,
       "alarm": null,
-      "total_value": 205.01
+      "total_value": 205.14
     },
     {
       "market_hash_name": "Charm | Lil' No. 2",
@@ -270,10 +270,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 16.27,
+      "previous_price": 17.81,
       "current_price": 17.81,
-      "change_percent": 9.47,
-      "alarm": "📈 Yükseliş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 516.49
     },
     {
@@ -286,10 +286,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 6.61,
+      "previous_price": 6.11,
       "current_price": 6.11,
-      "change_percent": -7.56,
-      "alarm": "📉 Düşüş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 164.97
     },
     {
@@ -302,9 +302,9 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 6.61,
+      "previous_price": 6.62,
       "current_price": 6.62,
-      "change_percent": 0.15,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 13.24
     },
@@ -318,11 +318,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 23.9,
-      "current_price": 25.95,
-      "change_percent": 8.58,
-      "alarm": "📈 Yükseliş",
-      "total_value": 51.9
+      "previous_price": 25.95,
+      "current_price": 25.96,
+      "change_percent": 0.04,
+      "alarm": null,
+      "total_value": 51.92
     },
     {
       "market_hash_name": "Desert Eagle | Heat Treated (Battle-Scarred)",
@@ -334,11 +334,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 48.82,
-      "current_price": 50.38,
-      "change_percent": 3.2,
+      "previous_price": 50.38,
+      "current_price": 50.39,
+      "change_percent": 0.02,
       "alarm": null,
-      "total_value": 352.66
+      "total_value": 352.73
     },
     {
       "market_hash_name": "Desert Eagle | Heat Treated (Field-Tested)",
@@ -350,11 +350,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 53.91,
-      "current_price": 51.39,
-      "change_percent": -4.67,
+      "previous_price": 51.39,
+      "current_price": 51.41,
+      "change_percent": 0.04,
       "alarm": null,
-      "total_value": 154.17
+      "total_value": 154.23
     },
     {
       "market_hash_name": "Desert Eagle | Heat Treated (Well-Worn)",
@@ -366,59 +366,59 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 48.82,
-      "current_price": 50.38,
-      "change_percent": 3.2,
+      "previous_price": 50.38,
+      "current_price": 50.39,
+      "change_percent": 0.02,
       "alarm": null,
-      "total_value": 201.52
+      "total_value": 201.56
     },
     {
       "market_hash_name": "Desert Eagle | Mecha Industries (Battle-Scarred)",
       "display_name": "Desert Eagle | Mecha Industries",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk6OGRbKFsJ_yWMWqVwuZ3j-lsTj-q2xsm4mzcyoqod3OXbgZyCsd4ELIOshO6kNWyNLnktVeIjdlDniv2jipXrnE8yUyPBFo",
-      "price_usd": 5.24,
+      "price_usd": 5.02,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 275.15,
-      "current_price": 266.64,
-      "change_percent": -3.09,
+      "previous_price": 266.64,
+      "current_price": 255.52,
+      "change_percent": -4.17,
       "alarm": null,
-      "total_value": 266.64
+      "total_value": 255.52
     },
     {
       "market_hash_name": "Desert Eagle | Mecha Industries (Minimal Wear)",
       "display_name": "Desert Eagle | Mecha Industries",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk6OGRbKFsJ_yWMWqVwuZ3j-1gSCGn20h042vSyY2tdyjCZwIlXJBxQeNe4EWxxoHkMOq0sQGIid5Fnyr42HtXrnE8p4gbgvE",
-      "price_usd": 8.34,
+      "price_usd": 7.55,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 398.74,
-      "current_price": 424.38,
-      "change_percent": 6.43,
-      "alarm": "📈 Yükseliş",
-      "total_value": 424.38
+      "previous_price": 424.38,
+      "current_price": 384.29,
+      "change_percent": -9.45,
+      "alarm": "📉 Düşüş",
+      "total_value": 384.29
     },
     {
       "market_hash_name": "Desert Eagle | Sputnik (Minimal Wear)",
       "display_name": "Desert Eagle | Sputnik",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL1m5fn8Sdk_OKRe7RsI_WBD2SV_ux6peRWQyC0nQlp5W6Hydz_In7CPQMjWcYmQrZZ5xLumtCxZrnhsQ2I3dkTmCz5jyoaujErvbhRuDcF4A",
-      "price_usd": 2.36,
+      "price_usd": 2.47,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 110.87,
-      "current_price": 120.09,
-      "change_percent": 8.32,
-      "alarm": "📈 Yükseliş",
-      "total_value": 120.09
+      "previous_price": 120.09,
+      "current_price": 125.72,
+      "change_percent": 4.69,
+      "alarm": null,
+      "total_value": 125.72
     },
     {
       "market_hash_name": "Desert Eagle | Tilted (Field-Tested)",
@@ -430,10 +430,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 8.65,
+      "previous_price": 9.16,
       "current_price": 9.16,
-      "change_percent": 5.9,
-      "alarm": "📈 Yükseliş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 9.16
     },
     {
@@ -457,32 +457,32 @@
       "display_name": "Five-SeveN | Hybrid",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL3l4Dl7idN6vyRbq17JeOWGGKe_uZvsvNgSxa7kBwxqnPSy9n4JHKfZgchCsYjQOIMt0bpl9HmNL_islaIgogXxH73ji5IvHxo_a9cBqQgp2A8",
-      "price_usd": 0.38,
+      "price_usd": 0.39,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 18.31,
-      "current_price": 19.34,
-      "change_percent": 5.63,
-      "alarm": "📈 Yükseliş",
-      "total_value": 19.34
+      "previous_price": 19.34,
+      "current_price": 19.85,
+      "change_percent": 2.64,
+      "alarm": null,
+      "total_value": 19.85
     },
     {
       "market_hash_name": "Galil AR | Control (Field-Tested)",
       "display_name": "Galil AR | Control",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL2n5rp8SNJ0PWvZK1hH_OcAHOCzuJJo_V7RiK2qhAitzSQl8GqdCmSalcgDsYhQLYOskG5wIfnP-zltFPZ3t5AnHn-j3kduHs65elRT-N7rfTwl0Ej",
-      "price_usd": 0.43,
+      "price_usd": 0.46,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 21.87,
-      "current_price": 21.88,
-      "change_percent": 0.05,
-      "alarm": null,
-      "total_value": 21.88
+      "previous_price": 21.88,
+      "current_price": 23.41,
+      "change_percent": 6.99,
+      "alarm": "📈 Yükseliş",
+      "total_value": 23.41
     },
     {
       "market_hash_name": "Galil AR | Destroyer (Field-Tested)",
@@ -510,10 +510,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 21.87,
+      "previous_price": 23.41,
       "current_price": 23.41,
-      "change_percent": 7.04,
-      "alarm": "📈 Yükseliş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 23.41
     },
     {
@@ -526,10 +526,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 6.1,
+      "previous_price": 5.6,
       "current_price": 5.6,
-      "change_percent": -8.2,
-      "alarm": "📉 Düşüş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 5.6
     },
     {
@@ -558,11 +558,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 210.56,
-      "current_price": 197.43,
-      "change_percent": -6.24,
-      "alarm": "📉 Düşüş",
-      "total_value": 197.43
+      "previous_price": 197.43,
+      "current_price": 197.49,
+      "change_percent": 0.03,
+      "alarm": null,
+      "total_value": 197.49
     },
     {
       "market_hash_name": "M4A1-S | Mud-Spec (Field-Tested)",
@@ -574,10 +574,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 17.8,
+      "previous_price": 19.34,
       "current_price": 19.34,
-      "change_percent": 8.65,
-      "alarm": "📈 Yükseliş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 19.34
     },
     {
@@ -585,16 +585,16 @@
       "display_name": "M4A1-S | Stratosphere",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8ypexwjFS4_ega6F_H_OGC1iD1fx3pO56XyG2hxgYvzSCkpu3eSjEOgUkDsRxR7RYsRexwNe0Y-O05VeNg90UmX2q33lJ7itvt-cKB71lpPNheQHx2Q",
-      "price_usd": 8.97,
+      "price_usd": 9.03,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 445.02,
-      "current_price": 456.44,
-      "change_percent": 2.57,
+      "previous_price": 456.44,
+      "current_price": 459.63,
+      "change_percent": 0.7,
       "alarm": null,
-      "total_value": 456.44
+      "total_value": 459.63
     },
     {
       "market_hash_name": "M4A4 | Evil Daimyo (Field-Tested)",
@@ -606,11 +606,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 149.53,
-      "current_price": 157.74,
-      "change_percent": 5.49,
-      "alarm": "📈 Yükseliş",
-      "total_value": 157.74
+      "previous_price": 157.74,
+      "current_price": 157.79,
+      "change_percent": 0.03,
+      "alarm": null,
+      "total_value": 157.79
     },
     {
       "market_hash_name": "MAC-10 | Pipe Down (Field-Tested)",
@@ -622,11 +622,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 28.99,
-      "current_price": 29.0,
+      "previous_price": 29.0,
+      "current_price": 29.01,
       "change_percent": 0.03,
       "alarm": null,
-      "total_value": 29.0
+      "total_value": 29.01
     },
     {
       "market_hash_name": "MAC-10 | Silver (Factory New)",
@@ -639,10 +639,10 @@
       "price_as_of": null,
       "price_estimated": false,
       "previous_price": 7.12,
-      "current_price": 7.12,
-      "change_percent": 0.0,
+      "current_price": 7.13,
+      "change_percent": 0.14,
       "alarm": null,
-      "total_value": 7.12
+      "total_value": 7.13
     },
     {
       "market_hash_name": "MAG-7 | Wildwood (Factory New)",
@@ -654,9 +654,9 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 9.15,
+      "previous_price": 9.16,
       "current_price": 9.16,
-      "change_percent": 0.11,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 45.8
     },
@@ -665,16 +665,16 @@
       "display_name": "MP5-SD | Liquidation",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL8jsPz-R1Y-s2jePF-JM-CG26TytF6ufB8Ri2ygRQovQKIn4vwNCaJalAgD8Z3E-YM4RiwmtXiP7m3sgbX3oMQyCr4jC5BvSxv5ekFB6J2-7qX0V-vbQmk7Q",
-      "price_usd": 0.08,
+      "price_usd": 0.09,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 4.58,
-      "current_price": 4.07,
-      "change_percent": -11.14,
-      "alarm": "🚨 Büyük düşüş",
-      "total_value": 4.07
+      "previous_price": 4.07,
+      "current_price": 4.58,
+      "change_percent": 12.53,
+      "alarm": "🔥 Fiyat alarmı",
+      "total_value": 4.58
     },
     {
       "market_hash_name": "MP7 | Coral Paisley (Minimal Wear)",
@@ -686,10 +686,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 4.07,
+      "previous_price": 3.05,
       "current_price": 3.05,
-      "change_percent": -25.06,
-      "alarm": "🚨 Büyük düşüş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 3.05
     },
     {
@@ -718,11 +718,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 33.06,
-      "current_price": 33.58,
-      "change_percent": 1.57,
+      "previous_price": 33.58,
+      "current_price": 33.59,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 33.58
+      "total_value": 33.59
     },
     {
       "market_hash_name": "Nova | Rain Station (Minimal Wear)",
@@ -745,16 +745,16 @@
       "display_name": "P2000 | Gnarled",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyL5lYayrXIL0PO_V7Q_cKDDMWuf0vpJp-57Qy2MmBgjuiiI1NquIn-XaFQiD5cmEOdY5hW5wdexNu-25gXdjo5Gyyn5jCkcvy5j4egcEf1yoYbSNtc",
-      "price_usd": 0.09,
+      "price_usd": 0.08,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
       "previous_price": 4.58,
-      "current_price": 4.58,
-      "change_percent": 0.0,
-      "alarm": null,
-      "total_value": 4.58
+      "current_price": 4.07,
+      "change_percent": -11.14,
+      "alarm": "🚨 Büyük düşüş",
+      "total_value": 4.07
     },
     {
       "market_hash_name": "P2000 | Red Wing (Minimal Wear)",
@@ -767,10 +767,10 @@
       "price_as_of": null,
       "price_estimated": false,
       "previous_price": 11.7,
-      "current_price": 11.7,
-      "change_percent": 0.0,
+      "current_price": 11.71,
+      "change_percent": 0.09,
       "alarm": null,
-      "total_value": 11.7
+      "total_value": 11.71
     },
     {
       "market_hash_name": "P250 | Constructivist (Factory New)",
@@ -783,10 +783,10 @@
       "price_as_of": null,
       "price_estimated": false,
       "previous_price": 7.12,
-      "current_price": 7.12,
-      "change_percent": 0.0,
+      "current_price": 7.13,
+      "change_percent": 0.14,
       "alarm": null,
-      "total_value": 49.84
+      "total_value": 49.91
     },
     {
       "market_hash_name": "P250 | Red Tide (Minimal Wear)",
@@ -798,11 +798,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 20.85,
-      "current_price": 20.86,
+      "previous_price": 20.86,
+      "current_price": 20.87,
       "change_percent": 0.05,
       "alarm": null,
-      "total_value": 41.72
+      "total_value": 41.74
     },
     {
       "market_hash_name": "P90 | Straight Dimes (Well-Worn)",
@@ -814,9 +814,9 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 2.03,
+      "previous_price": 2.04,
       "current_price": 2.04,
-      "change_percent": 0.49,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 2.04
     },
@@ -830,10 +830,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 6.1,
+      "previous_price": 5.6,
       "current_price": 5.6,
-      "change_percent": -8.2,
-      "alarm": "📉 Düşüş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 5.6
     },
     {
@@ -846,9 +846,9 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 9.66,
+      "previous_price": 9.67,
       "current_price": 9.67,
-      "change_percent": 0.1,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 87.03
     },
@@ -862,10 +862,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 6.61,
+      "previous_price": 6.11,
       "current_price": 6.11,
-      "change_percent": -7.56,
-      "alarm": "📉 Düşüş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 109.98
     },
     {
@@ -878,10 +878,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 2.03,
+      "previous_price": 2.54,
       "current_price": 2.54,
-      "change_percent": 25.12,
-      "alarm": "🔥 Fiyat alarmı",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 2.54
     },
     {
@@ -889,16 +889,16 @@
       "display_name": "SG 553 | Dragon Tech",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLimcO1qx1Y-s29b_E4c8-QF2WV09FyouBuQCeMmRQguynLw9ygIHnGbgYlDpciEeBYsEPux9ThMuOz4ACLjY1FmX-viitMvCZp5_FCD_QeAJd5TA",
-      "price_usd": 0.7,
+      "price_usd": 0.72,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 33.57,
-      "current_price": 35.62,
-      "change_percent": 6.11,
-      "alarm": "📈 Yükseliş",
-      "total_value": 35.62
+      "previous_price": 35.62,
+      "current_price": 36.65,
+      "change_percent": 2.89,
+      "alarm": null,
+      "total_value": 36.65
     },
     {
       "market_hash_name": "SSG 08 | Abyss (Minimal Wear)",
@@ -910,11 +910,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 51.37,
-      "current_price": 52.41,
-      "change_percent": 2.02,
+      "previous_price": 52.41,
+      "current_price": 52.43,
+      "change_percent": 0.04,
       "alarm": null,
-      "total_value": 52.41
+      "total_value": 52.43
     },
     {
       "market_hash_name": "SSG 08 | Tiger Tear (Field-Tested)",
@@ -926,10 +926,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 1.53,
+      "previous_price": 2.04,
       "current_price": 2.04,
-      "change_percent": 33.33,
-      "alarm": "🔥 Fiyat alarmı",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 2.04
     },
     {
@@ -942,9 +942,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 5.59,
+      "previous_price": 5.6,
       "current_price": 5.6,
-      "change_percent": 0.18,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 5.6
     },
@@ -958,9 +958,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 2.03,
+      "previous_price": 2.04,
       "current_price": 2.04,
-      "change_percent": 0.49,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 2.04
     },
@@ -974,10 +974,10 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 2.54,
+      "previous_price": 2.04,
       "current_price": 2.04,
-      "change_percent": -19.69,
-      "alarm": "🚨 Büyük düşüş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 2.04
     },
     {
@@ -990,9 +990,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 2.03,
+      "previous_price": 2.04,
       "current_price": 2.04,
-      "change_percent": 0.49,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 2.04
     },
@@ -1006,11 +1006,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 112.4,
-      "current_price": 111.95,
-      "change_percent": -0.4,
+      "previous_price": 111.95,
+      "current_price": 111.98,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 111.95
+      "total_value": 111.98
     },
     {
       "market_hash_name": "StatTrak™ M4A4 | Choppa (Well-Worn)",
@@ -1022,10 +1022,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 6.1,
+      "previous_price": 5.6,
       "current_price": 5.6,
-      "change_percent": -8.2,
-      "alarm": "📉 Düşüş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 5.6
     },
     {
@@ -1038,10 +1038,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 4.07,
+      "previous_price": 4.58,
       "current_price": 4.58,
-      "change_percent": 12.53,
-      "alarm": "🔥 Fiyat alarmı",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 4.58
     },
     {
@@ -1054,10 +1054,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 4.07,
+      "previous_price": 4.58,
       "current_price": 4.58,
-      "change_percent": 12.53,
-      "alarm": "🔥 Fiyat alarmı",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 4.58
     },
     {
@@ -1070,11 +1070,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 26.45,
-      "current_price": 29.51,
-      "change_percent": 11.57,
-      "alarm": "🔥 Fiyat alarmı",
-      "total_value": 29.51
+      "previous_price": 29.51,
+      "current_price": 29.52,
+      "change_percent": 0.03,
+      "alarm": null,
+      "total_value": 29.52
     },
     {
       "market_hash_name": "StatTrak™ USP-S | PC-GRN (Minimal Wear)",
@@ -1086,11 +1086,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 35.09,
-      "current_price": 35.11,
-      "change_percent": 0.06,
+      "previous_price": 35.11,
+      "current_price": 35.12,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 35.11
+      "total_value": 35.12
     },
     {
       "market_hash_name": "Sticker Slab | 9z Team (Glitter) | Rio 2022",
@@ -1102,11 +1102,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 48.32,
-      "current_price": 48.85,
-      "change_percent": 1.1,
+      "previous_price": 48.85,
+      "current_price": 48.86,
+      "change_percent": 0.02,
       "alarm": null,
-      "total_value": 48.85
+      "total_value": 48.86
     },
     {
       "market_hash_name": "Sticker Slab | 9z Team | Rio 2022",
@@ -1118,11 +1118,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 23.9,
-      "current_price": 21.37,
-      "change_percent": -10.59,
-      "alarm": "🚨 Büyük düşüş",
-      "total_value": 85.48
+      "previous_price": 21.37,
+      "current_price": 21.38,
+      "change_percent": 0.05,
+      "alarm": null,
+      "total_value": 85.52
     },
     {
       "market_hash_name": "Sticker Slab | Apeks (Glitter) | Paris 2023",
@@ -1134,27 +1134,27 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 25.94,
-      "current_price": 25.95,
+      "previous_price": 25.95,
+      "current_price": 25.96,
       "change_percent": 0.04,
       "alarm": null,
-      "total_value": 103.8
+      "total_value": 103.84
     },
     {
       "market_hash_name": "Sticker Slab | BLAST.tv (Holo) | Paris 2023",
       "display_name": "Sticker Slab | BLAST.tv (Holo) | Paris 2023",
       "quantity": 6,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjNqgJ3KEtwYnp8j25krzfhX-kpnfrHEOus39P-o8dKnEXj7CwLsi5LkxTn7hwhlzsG6DyYqtdXzBb1QpDMciQ-FY4xO4jJS5YAniok40",
-      "price_usd": 0.43,
+      "price_usd": 0.44,
       "price_basis": "skinport",
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 21.87,
-      "current_price": 21.88,
-      "change_percent": 0.05,
+      "previous_price": 21.88,
+      "current_price": 22.4,
+      "change_percent": 2.38,
       "alarm": null,
-      "total_value": 131.28
+      "total_value": 134.4
     },
     {
       "market_hash_name": "Sticker Slab | Bolt Charge",
@@ -1166,11 +1166,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 31.53,
-      "current_price": 31.55,
-      "change_percent": 0.06,
+      "previous_price": 31.55,
+      "current_price": 31.56,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 63.1
+      "total_value": 63.12
     },
     {
       "market_hash_name": "Sticker Slab | Bolt Energy",
@@ -1182,59 +1182,59 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 25.94,
-      "current_price": 25.95,
+      "previous_price": 25.95,
+      "current_price": 25.96,
       "change_percent": 0.04,
       "alarm": null,
-      "total_value": 77.85
+      "total_value": 77.88
     },
     {
       "market_hash_name": "Sticker Slab | Bolt Energy (Foil)",
       "display_name": "Sticker Slab | Bolt Energy (Foil)",
       "quantity": 5,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMmuOHaC619h7cjx5lzqRBPln5rf_jBa6ebhbqtkLM-fB2CY1eB_vuZWQCe2qkx05mi6ydi3d36UP1QoWJR2RecC4BDrl9TkM--zsgSIjopEmSr-hiNO6Cw94u0GVr1lpPPCZh68lg",
-      "price_usd": 1.0,
+      "price_usd": 1.01,
       "price_basis": "skinport",
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 52.38,
-      "current_price": 50.89,
-      "change_percent": -2.84,
+      "previous_price": 50.89,
+      "current_price": 51.41,
+      "change_percent": 1.02,
       "alarm": null,
-      "total_value": 254.45
+      "total_value": 257.05
     },
     {
       "market_hash_name": "Sticker Slab | Bolt Strike",
       "display_name": "Sticker Slab | Bolt Strike",
       "quantity": 4,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMmuOHaC619h7cjx5lzqRBPln5rf_jBa6ebheKV9JeKsAm6Xyfp4ue9ucD2kmiJ24GjQpdyub3PBaFUmCJR2ELNfuka4lofmZuLq4gzeiIpMyCz6iigYvC9r5OwDBao7uvqAsx1M5gA",
-      "price_usd": 0.55,
+      "price_usd": 0.56,
       "price_basis": "skinport",
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 28.99,
-      "current_price": 27.99,
-      "change_percent": -3.45,
+      "previous_price": 27.99,
+      "current_price": 28.5,
+      "change_percent": 1.82,
       "alarm": null,
-      "total_value": 111.96
+      "total_value": 114.0
     },
     {
       "market_hash_name": "Sticker Slab | Bolt Strike (Foil)",
       "display_name": "Sticker Slab | Bolt Strike (Foil)",
       "quantity": 5,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMmuOHaC619h7cjx5lzqRBPln5rf_jBa6ebhbqtkLM-fB2CY1eB_vuZWWz68qkx05mi6ydi3cniUPA8oWZZzTOdetRe7kNThNLjnsQLW3d9DxX_42CxAvSc_t-lTB71lpPNJ8EqLrg",
-      "price_usd": 1.61,
+      "price_usd": 1.62,
       "price_basis": "skinport",
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 81.37,
-      "current_price": 81.93,
-      "change_percent": 0.69,
+      "previous_price": 81.93,
+      "current_price": 82.46,
+      "change_percent": 0.65,
       "alarm": null,
-      "total_value": 409.65
+      "total_value": 412.3
     },
     {
       "market_hash_name": "Sticker Slab | Boom Blast",
@@ -1246,9 +1246,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 23.9,
+      "previous_price": 23.41,
       "current_price": 23.41,
-      "change_percent": -2.05,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 140.46
     },
@@ -1262,9 +1262,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 18.82,
+      "previous_price": 18.83,
       "current_price": 18.83,
-      "change_percent": 0.05,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 56.49
     },
@@ -1278,9 +1278,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 23.4,
+      "previous_price": 23.41,
       "current_price": 23.41,
-      "change_percent": 0.04,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 93.64
     },
@@ -1294,9 +1294,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 18.82,
+      "previous_price": 18.83,
       "current_price": 18.83,
-      "change_percent": 0.05,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 37.66
     },
@@ -1310,9 +1310,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 23.9,
+      "previous_price": 23.92,
       "current_price": 23.92,
-      "change_percent": 0.08,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 119.6
     },
@@ -1326,9 +1326,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 24.41,
+      "previous_price": 23.92,
       "current_price": 23.92,
-      "change_percent": -2.01,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 119.6
     },
@@ -1337,32 +1337,32 @@
       "display_name": "Sticker Slab | Boom Trail",
       "quantity": 4,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMmuOHaC619h7cjx5lzqRBPln5rf_jBa6ebheKV9JeKsC3-AzeFlue5ncC-8gA8Y4m7Qz7CqdmWTaFBxCMd1RbYKukLql4fnZrjnsQfciY9AxHit3SMYuC4_4LsGBPUk5OSJ2DrDHfev",
-      "price_usd": 0.43,
+      "price_usd": 0.44,
       "price_basis": "skinport",
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 22.89,
-      "current_price": 21.88,
-      "change_percent": -4.41,
+      "previous_price": 21.88,
+      "current_price": 22.4,
+      "change_percent": 2.38,
       "alarm": null,
-      "total_value": 87.52
+      "total_value": 89.6
     },
     {
       "market_hash_name": "Sticker Slab | Boom Trail (Glitter)",
       "display_name": "Sticker Slab | Boom Trail (Glitter)",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMmuOHaC619h7cjx5lzqRBPln5rf_jBa6ebhb6hkNOSWHFiV2f56v_JgQCeMkxIyoQLUydqsHniQcAR0A8NxQu4L4BO5k9S1P-nh5VSM3d1NxCmvhylKuips4rkCBaQh-fDJz1aWzoz6PJ4",
-      "price_usd": 0.49,
+      "price_usd": 0.5,
       "price_basis": "skinport",
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 24.92,
-      "current_price": 24.93,
-      "change_percent": 0.04,
+      "previous_price": 24.93,
+      "current_price": 25.45,
+      "change_percent": 2.09,
       "alarm": null,
-      "total_value": 24.93
+      "total_value": 25.45
     },
     {
       "market_hash_name": "Sticker Slab | Clavis",
@@ -1374,11 +1374,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 17.29,
-      "current_price": 16.79,
-      "change_percent": -2.89,
+      "previous_price": 16.79,
+      "current_price": 16.8,
+      "change_percent": 0.06,
       "alarm": null,
-      "total_value": 33.58
+      "total_value": 33.6
     },
     {
       "market_hash_name": "Sticker Slab | Clavis (Holo)",
@@ -1390,9 +1390,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 18.82,
+      "previous_price": 18.83,
       "current_price": 18.83,
-      "change_percent": 0.05,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 18.83
     },
@@ -1406,11 +1406,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 29.5,
-      "current_price": 29.51,
+      "previous_price": 29.51,
+      "current_price": 29.52,
       "change_percent": 0.03,
       "alarm": null,
-      "total_value": 147.55
+      "total_value": 147.6
     },
     {
       "market_hash_name": "Sticker Slab | Fluxo (Holo) | Paris 2023",
@@ -1422,11 +1422,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 79.34,
-      "current_price": 77.85,
-      "change_percent": -1.88,
+      "previous_price": 77.85,
+      "current_price": 77.88,
+      "change_percent": 0.04,
       "alarm": null,
-      "total_value": 155.7
+      "total_value": 155.76
     },
     {
       "market_hash_name": "Sticker Slab | High Heat",
@@ -1438,11 +1438,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 31.02,
-      "current_price": 33.58,
-      "change_percent": 8.25,
-      "alarm": "📈 Yükseliş",
-      "total_value": 268.64
+      "previous_price": 33.58,
+      "current_price": 33.59,
+      "change_percent": 0.03,
+      "alarm": null,
+      "total_value": 268.72
     },
     {
       "market_hash_name": "Sticker Slab | Hot Rod Heat",
@@ -1454,9 +1454,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 23.9,
+      "previous_price": 23.92,
       "current_price": 23.92,
-      "change_percent": 0.08,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 95.68
     },
@@ -1470,9 +1470,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 23.9,
+      "previous_price": 23.92,
       "current_price": 23.92,
-      "change_percent": 0.08,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 119.6
     },
@@ -1486,9 +1486,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 18.82,
+      "previous_price": 18.32,
       "current_price": 18.32,
-      "change_percent": -2.66,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 91.6
     },
@@ -1502,11 +1502,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 26.96,
-      "current_price": 26.97,
+      "previous_price": 26.97,
+      "current_price": 26.98,
       "change_percent": 0.04,
       "alarm": null,
-      "total_value": 107.88
+      "total_value": 107.92
     },
     {
       "market_hash_name": "Sticker Slab | Lorena",
@@ -1518,9 +1518,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 23.4,
+      "previous_price": 23.41,
       "current_price": 23.41,
-      "change_percent": 0.04,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 93.64
     },
@@ -1529,16 +1529,16 @@
       "display_name": "Sticker Slab | MIBR (Gold) | Budapest 2025",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMi0MSnHtwM6-Y72-GbgThH1ocezqHdkvKXgPvQ8IqDFCDKWkrwgseM4GCvjxUoj4jiBytepdHrGPQQjD5Z1F7ZY4Q74zINx0HC-5Q",
-      "price_usd": 1.18,
+      "price_usd": 1.19,
       "price_basis": "skinport",
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 60.52,
-      "current_price": 60.04,
-      "change_percent": -0.79,
+      "previous_price": 60.04,
+      "current_price": 60.57,
+      "change_percent": 0.88,
       "alarm": null,
-      "total_value": 60.04
+      "total_value": 60.57
     },
     {
       "market_hash_name": "Sticker Slab | Natus Vincere (Foil) | Austin 2025",
@@ -1550,10 +1550,10 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 18.82,
+      "previous_price": 19.85,
       "current_price": 19.85,
-      "change_percent": 5.47,
-      "alarm": "📈 Yükseliş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 39.7
     },
     {
@@ -1566,11 +1566,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 40.18,
-      "current_price": 40.2,
-      "change_percent": 0.05,
+      "previous_price": 40.2,
+      "current_price": 40.21,
+      "change_percent": 0.02,
       "alarm": null,
-      "total_value": 120.6
+      "total_value": 120.63
     },
     {
       "market_hash_name": "Sticker Slab | Scorch Loop",
@@ -1582,11 +1582,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 25.94,
-      "current_price": 25.95,
+      "previous_price": 25.95,
+      "current_price": 25.96,
       "change_percent": 0.04,
       "alarm": null,
-      "total_value": 77.85
+      "total_value": 77.88
     },
     {
       "market_hash_name": "Sticker Slab | Scorch Loop (Reverse)",
@@ -1598,11 +1598,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 25.94,
-      "current_price": 25.95,
+      "previous_price": 25.95,
+      "current_price": 25.96,
       "change_percent": 0.04,
       "alarm": null,
-      "total_value": 77.85
+      "total_value": 77.88
     },
     {
       "market_hash_name": "Sticker Slab | Spirit (Foil) | 2020 RMR",
@@ -1614,11 +1614,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 80.87,
-      "current_price": 80.91,
-      "change_percent": 0.05,
+      "previous_price": 80.91,
+      "current_price": 80.93,
+      "change_percent": 0.02,
       "alarm": null,
-      "total_value": 161.82
+      "total_value": 161.86
     },
     {
       "market_hash_name": "Sticker Slab | Spirit (Holo) | 2020 RMR",
@@ -1630,10 +1630,10 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 31.02,
+      "previous_price": 33.08,
       "current_price": 33.08,
-      "change_percent": 6.64,
-      "alarm": "📈 Yükseliş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 165.4
     },
     {
@@ -1646,9 +1646,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 24.41,
+      "previous_price": 23.92,
       "current_price": 23.92,
-      "change_percent": -2.01,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 23.92
     },
@@ -1662,11 +1662,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 37.13,
-      "current_price": 37.15,
-      "change_percent": 0.05,
+      "previous_price": 37.15,
+      "current_price": 37.16,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 111.45
+      "total_value": 111.48
     },
     {
       "market_hash_name": "Sticker Slab | Vitality (Glitter) | Antwerp 2022",
@@ -1678,9 +1678,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 6.1,
+      "previous_price": 6.11,
       "current_price": 6.11,
-      "change_percent": 0.16,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 12.22
     },
@@ -1689,16 +1689,16 @@
       "display_name": "Sticker Slab | Vitality (Glitter) | Rio 2022",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjNioOinHtwQ64o7g62bgTRTlipPywnMIuqeRO_MjJPKQCDbGmbhy5LI9GHzhxBl1426HyYuvJ3_FPQEgCJMiQOQL4BPpl8qnab0HVk9fHQ",
-      "price_usd": 0.55,
+      "price_usd": 0.56,
       "price_basis": "skinport",
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 29.5,
-      "current_price": 27.99,
-      "change_percent": -5.12,
-      "alarm": "📉 Düşüş",
-      "total_value": 27.99
+      "previous_price": 27.99,
+      "current_price": 28.5,
+      "change_percent": 1.82,
+      "alarm": null,
+      "total_value": 28.5
     },
     {
       "market_hash_name": "Sticker Slab | Vitality (Gold) | 2020 RMR",
@@ -1710,11 +1710,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 97.65,
-      "current_price": 98.21,
-      "change_percent": 0.57,
+      "previous_price": 98.21,
+      "current_price": 98.24,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 98.21
+      "total_value": 98.24
     },
     {
       "market_hash_name": "Sticker Slab | Vitality (Gold) | Austin 2025",
@@ -1726,27 +1726,27 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 69.68,
-      "current_price": 67.17,
-      "change_percent": -3.6,
+      "previous_price": 67.17,
+      "current_price": 67.19,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 67.17
+      "total_value": 67.19
     },
     {
       "market_hash_name": "Sticker Slab | Vitality (Gold) | Paris 2023",
       "display_name": "Sticker Slab | Vitality (Gold) | Paris 2023",
       "quantity": 2,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjNqgJ3KEtwYnp8ji403mfhr-kpLfrHEOus39P-pvc6eWWGHJl7104OQ-HyzizBhx5mzcmdz7cH-fZlIkD8QkR-9etxK_jJS5YN3YeHte",
-      "price_usd": 1.91,
+      "price_usd": 1.92,
       "price_basis": "skinport",
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 95.62,
-      "current_price": 97.19,
-      "change_percent": 1.64,
+      "previous_price": 97.19,
+      "current_price": 97.73,
+      "change_percent": 0.56,
       "alarm": null,
-      "total_value": 194.38
+      "total_value": 195.46
     },
     {
       "market_hash_name": "Sticker Slab | Vitality (Holo) | 2020 RMR",
@@ -1758,11 +1758,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 26.45,
-      "current_price": 26.46,
+      "previous_price": 26.46,
+      "current_price": 26.47,
       "change_percent": 0.04,
       "alarm": null,
-      "total_value": 52.92
+      "total_value": 52.94
     },
     {
       "market_hash_name": "Sticker Slab | Vitality (Holo) | Budapest 2025",
@@ -1774,11 +1774,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 47.3,
-      "current_price": 47.32,
+      "previous_price": 47.32,
+      "current_price": 47.34,
       "change_percent": 0.04,
       "alarm": null,
-      "total_value": 47.32
+      "total_value": 47.34
     },
     {
       "market_hash_name": "Sticker Slab | Vitality | 2020 RMR",
@@ -1790,9 +1790,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 23.9,
+      "previous_price": 22.9,
       "current_price": 22.9,
-      "change_percent": -4.18,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 45.8
     },
@@ -1806,11 +1806,11 @@
       "price_label": "csgotrader Steam ortalaması · 24 saat",
       "price_as_of": "last_24h",
       "price_estimated": true,
-      "previous_price": 30.52,
-      "current_price": 30.53,
+      "previous_price": 30.53,
+      "current_price": 30.54,
       "change_percent": 0.03,
       "alarm": null,
-      "total_value": 61.06
+      "total_value": 61.08
     },
     {
       "market_hash_name": "Sticker Slab | Vitality | Austin 2025",
@@ -1822,10 +1822,10 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 18.82,
+      "previous_price": 19.85,
       "current_price": 19.85,
-      "change_percent": 5.47,
-      "alarm": "📈 Yükseliş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 39.7
     },
     {
@@ -1838,9 +1838,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 18.82,
+      "previous_price": 18.83,
       "current_price": 18.83,
-      "change_percent": 0.05,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 75.32
     },
@@ -1854,9 +1854,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 12.71,
+      "previous_price": 12.72,
       "current_price": 12.72,
-      "change_percent": 0.08,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 25.44
     },
@@ -1871,10 +1871,10 @@
       "price_as_of": null,
       "price_estimated": true,
       "previous_price": 15.77,
-      "current_price": 15.77,
-      "change_percent": 0.0,
+      "current_price": 15.78,
+      "change_percent": 0.06,
       "alarm": null,
-      "total_value": 31.54
+      "total_value": 31.56
     },
     {
       "market_hash_name": "Sticker Slab | ZywOo (Foil, Champion) | Austin 2025",
@@ -1886,11 +1886,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 26.45,
-      "current_price": 24.42,
-      "change_percent": -7.67,
-      "alarm": "📉 Düşüş",
-      "total_value": 48.84
+      "previous_price": 24.42,
+      "current_price": 24.43,
+      "change_percent": 0.04,
+      "alarm": null,
+      "total_value": 48.86
     },
     {
       "market_hash_name": "Sticker Slab | ZywOo (Glitter) | Copenhagen 2024",
@@ -1902,11 +1902,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 31.02,
-      "current_price": 30.02,
-      "change_percent": -3.22,
+      "previous_price": 30.02,
+      "current_price": 30.03,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 30.02
+      "total_value": 30.03
     },
     {
       "market_hash_name": "Sticker Slab | ZywOo (Glitter, Champion) | Paris 2023",
@@ -1918,11 +1918,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 31.02,
-      "current_price": 31.04,
-      "change_percent": 0.06,
+      "previous_price": 31.04,
+      "current_price": 31.05,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 31.04
+      "total_value": 31.05
     },
     {
       "market_hash_name": "Sticker Slab | ZywOo (Holo, Champion) | Austin 2025",
@@ -1934,11 +1934,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 49.33,
-      "current_price": 49.36,
-      "change_percent": 0.06,
+      "previous_price": 49.36,
+      "current_price": 49.37,
+      "change_percent": 0.02,
       "alarm": null,
-      "total_value": 49.36
+      "total_value": 49.37
     },
     {
       "market_hash_name": "Sticker Slab | ZywOo | Antwerp 2022",
@@ -1950,9 +1950,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 2.03,
+      "previous_price": 2.04,
       "current_price": 2.04,
-      "change_percent": 0.49,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 2.04
     },
@@ -1966,11 +1966,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 21.36,
-      "current_price": 21.37,
+      "previous_price": 21.37,
+      "current_price": 21.38,
       "change_percent": 0.05,
       "alarm": null,
-      "total_value": 42.74
+      "total_value": 42.76
     },
     {
       "market_hash_name": "Sticker Slab | apEX (Holo) | Budapest 2025",
@@ -1982,9 +1982,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 13.73,
+      "previous_price": 13.74,
       "current_price": 13.74,
-      "change_percent": 0.07,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 13.74
     },
@@ -1993,16 +1993,16 @@
       "display_name": "Sticker Slab | apEX (Holo, Champion) | Budapest 2025",
       "quantity": 3,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMi0MSnHtwM6547z1Vj3RAXOnZ7h8DJS4PyRYKthL8_CXTLF_r0h_uBsSyrglxl3sWmAmN-sJC2eaQB1D5UkE-8D4Bi-ktfgNeLmslGL34hbjXKpL21WbK0",
-      "price_usd": 0.49,
+      "price_usd": 0.5,
       "price_basis": "skinport",
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 24.92,
-      "current_price": 24.93,
-      "change_percent": 0.04,
+      "previous_price": 24.93,
+      "current_price": 25.45,
+      "change_percent": 2.09,
       "alarm": null,
-      "total_value": 74.79
+      "total_value": 76.35
     },
     {
       "market_hash_name": "Sticker Slab | donk (Champion) | Shanghai 2024",
@@ -2014,27 +2014,27 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 26.96,
-      "current_price": 26.97,
+      "previous_price": 26.97,
+      "current_price": 26.98,
       "change_percent": 0.04,
       "alarm": null,
-      "total_value": 80.91
+      "total_value": 80.94
     },
     {
       "market_hash_name": "Sticker Slab | donk (Foil) | Austin 2025",
       "display_name": "Sticker Slab | donk (Foil) | Austin 2025",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjMu0JinHtwM6547z1V3oTxbOmJnp8R0KvKf7V_c6bqSRWWLBlLty4udqSSzjlkom5mjSy9usJXKXbVBzD5AhTO4M4Ua5kdL5d7S1771BMnA",
-      "price_usd": 1.61,
+      "price_usd": 1.62,
       "price_basis": "skinport",
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 81.37,
-      "current_price": 81.93,
-      "change_percent": 0.69,
+      "previous_price": 81.93,
+      "current_price": 82.46,
+      "change_percent": 0.65,
       "alarm": null,
-      "total_value": 81.93
+      "total_value": 82.46
     },
     {
       "market_hash_name": "Sticker Slab | donk (Glitter) | Shanghai 2024",
@@ -2046,11 +2046,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 57.47,
-      "current_price": 58.01,
-      "change_percent": 0.94,
+      "previous_price": 58.01,
+      "current_price": 58.03,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 116.02
+      "total_value": 116.06
     },
     {
       "market_hash_name": "Sticker Slab | donk (Glitter, Champion) | Shanghai 2024",
@@ -2062,11 +2062,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 38.14,
-      "current_price": 38.16,
-      "change_percent": 0.05,
+      "previous_price": 38.16,
+      "current_price": 38.17,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 228.96
+      "total_value": 229.02
     },
     {
       "market_hash_name": "Sticker Slab | donk (Holo, Champion) | Shanghai 2024",
@@ -2078,11 +2078,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 112.4,
-      "current_price": 112.46,
-      "change_percent": 0.05,
+      "previous_price": 112.46,
+      "current_price": 112.49,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 112.46
+      "total_value": 112.49
     },
     {
       "market_hash_name": "Sticker Slab | donk | Austin 2025",
@@ -2094,11 +2094,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 40.69,
-      "current_price": 40.71,
-      "change_percent": 0.05,
+      "previous_price": 40.71,
+      "current_price": 40.72,
+      "change_percent": 0.02,
       "alarm": null,
-      "total_value": 122.13
+      "total_value": 122.16
     },
     {
       "market_hash_name": "Sticker Slab | donk | Copenhagen 2024",
@@ -2110,11 +2110,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 52.89,
-      "current_price": 51.9,
-      "change_percent": -1.87,
+      "previous_price": 51.9,
+      "current_price": 51.92,
+      "change_percent": 0.04,
       "alarm": null,
-      "total_value": 103.8
+      "total_value": 103.84
     },
     {
       "market_hash_name": "Sticker Slab | donk | Shanghai 2024",
@@ -2126,11 +2126,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 32.04,
-      "current_price": 32.06,
-      "change_percent": 0.06,
+      "previous_price": 32.06,
+      "current_price": 32.07,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 64.12
+      "total_value": 64.14
     },
     {
       "market_hash_name": "Sticker Slab | s1mple (Glitter) | Antwerp 2022",
@@ -2142,11 +2142,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 66.12,
-      "current_price": 67.17,
-      "change_percent": 1.59,
+      "previous_price": 67.17,
+      "current_price": 67.19,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 67.17
+      "total_value": 67.19
     },
     {
       "market_hash_name": "Sticker Slab | s1mple (Holo) | Stockholm 2021",
@@ -2158,11 +2158,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 138.34,
-      "current_price": 139.43,
-      "change_percent": 0.79,
+      "previous_price": 139.43,
+      "current_price": 139.47,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 418.29
+      "total_value": 418.41
     },
     {
       "market_hash_name": "Sticker Slab | s1mple | Paris 2023",
@@ -2174,9 +2174,9 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 23.4,
+      "previous_price": 23.92,
       "current_price": 23.92,
-      "change_percent": 2.22,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 47.84
     },
@@ -2190,11 +2190,11 @@
       "price_label": "Skinport (Steam'e ayarlı)",
       "price_as_of": null,
       "price_estimated": true,
-      "previous_price": 36.62,
-      "current_price": 38.16,
-      "change_percent": 4.21,
+      "previous_price": 38.16,
+      "current_price": 38.17,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 228.96
+      "total_value": 229.02
     },
     {
       "market_hash_name": "Sticker | 9z Team (Glitter) | Antwerp 2022",
@@ -2206,11 +2206,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 70.69,
-      "current_price": 61.06,
-      "change_percent": -13.62,
-      "alarm": "🚨 Büyük düşüş",
-      "total_value": 61.06
+      "previous_price": 61.06,
+      "current_price": 61.08,
+      "change_percent": 0.03,
+      "alarm": null,
+      "total_value": 61.08
     },
     {
       "market_hash_name": "Sticker | 9z Team | Rio 2022",
@@ -2238,9 +2238,9 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 2.03,
+      "previous_price": 2.04,
       "current_price": 2.04,
-      "change_percent": 0.49,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 20.4
     },
@@ -2254,9 +2254,9 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 14.24,
+      "previous_price": 14.25,
       "current_price": 14.25,
-      "change_percent": 0.07,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 128.25
     },
@@ -2286,27 +2286,27 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 98.16,
-      "current_price": 94.65,
-      "change_percent": -3.58,
+      "previous_price": 94.65,
+      "current_price": 94.67,
+      "change_percent": 0.02,
       "alarm": null,
-      "total_value": 94.65
+      "total_value": 94.67
     },
     {
       "market_hash_name": "Sticker | Fluxo (Holo) | Paris 2023",
       "display_name": "Sticker | Fluxo (Holo) | Paris 2023",
       "quantity": 2,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjNqgJ3KEtwYnp8jy5kz_fhX-kpmuqyRY7fD8MPBudqLLXz_GkeovtuI_Hi3rlEUh4zyBntqsc33DZw8iAowwG7D_RpTQEQ",
-      "price_usd": 1.35,
+      "price_usd": 1.34,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 68.66,
-      "current_price": 68.69,
-      "change_percent": 0.04,
+      "previous_price": 68.69,
+      "current_price": 68.21,
+      "change_percent": -0.7,
       "alarm": null,
-      "total_value": 137.38
+      "total_value": 136.42
     },
     {
       "market_hash_name": "Sticker | High Heat",
@@ -2318,11 +2318,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 27.97,
-      "current_price": 25.95,
-      "change_percent": -7.22,
-      "alarm": "📉 Düşüş",
-      "total_value": 77.85
+      "previous_price": 25.95,
+      "current_price": 25.96,
+      "change_percent": 0.04,
+      "alarm": null,
+      "total_value": 77.88
     },
     {
       "market_hash_name": "Sticker | Natus Vincere (Gold) | Budapest 2025",
@@ -2334,11 +2334,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 111.89,
-      "current_price": 106.86,
-      "change_percent": -4.5,
+      "previous_price": 106.86,
+      "current_price": 106.89,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 213.72
+      "total_value": 213.78
     },
     {
       "market_hash_name": "Sticker | Natus Vincere (Holo) | 2020 RMR",
@@ -2350,9 +2350,9 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 18.31,
+      "previous_price": 17.81,
       "current_price": 17.81,
-      "change_percent": -2.73,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 124.67
     },
@@ -2366,11 +2366,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 66.12,
-      "current_price": 68.69,
-      "change_percent": 3.89,
+      "previous_price": 68.69,
+      "current_price": 68.71,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 68.69
+      "total_value": 68.71
     },
     {
       "market_hash_name": "Sticker | Team Spirit | Copenhagen 2024",
@@ -2382,10 +2382,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 4.07,
+      "previous_price": 4.58,
       "current_price": 4.58,
-      "change_percent": 12.53,
-      "alarm": "🔥 Fiyat alarmı",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 4.58
     },
     {
@@ -2393,16 +2393,16 @@
       "display_name": "Sticker | Vitality (Foil) | Stockholm 2021",
       "quantity": 1,
       "image_url": "https://community.cloudflare.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGJai0ki7VeTHjNm1Onic7QQlpta7_FDzQCL3kZ_ss3cKuqX-bqZvc6aRXDTJw-91trhtS3njxEwk5TuEwtn7dn2QOFNyW5NuBbldzpTpZFY",
-      "price_usd": 0.6,
+      "price_usd": 0.59,
       "price_basis": "csroi",
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 31.02,
-      "current_price": 30.53,
-      "change_percent": -1.58,
+      "previous_price": 30.53,
+      "current_price": 30.03,
+      "change_percent": -1.64,
       "alarm": null,
-      "total_value": 30.53
+      "total_value": 30.03
     },
     {
       "market_hash_name": "Sticker | Vitality (Holo) | Budapest 2025",
@@ -2414,11 +2414,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 58.49,
-      "current_price": 58.52,
-      "change_percent": 0.05,
+      "previous_price": 58.52,
+      "current_price": 58.53,
+      "change_percent": 0.02,
       "alarm": null,
-      "total_value": 117.04
+      "total_value": 117.06
     },
     {
       "market_hash_name": "Sticker | ZywOo (Champion) | Paris 2023",
@@ -2446,11 +2446,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 29.5,
-      "current_price": 37.15,
-      "change_percent": 25.93,
-      "alarm": "🔥 Fiyat alarmı",
-      "total_value": 37.15
+      "previous_price": 37.15,
+      "current_price": 37.16,
+      "change_percent": 0.03,
+      "alarm": null,
+      "total_value": 37.16
     },
     {
       "market_hash_name": "Sticker | ZywOo | Antwerp 2022",
@@ -2462,9 +2462,9 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 2.03,
+      "previous_price": 2.04,
       "current_price": 2.04,
-      "change_percent": 0.49,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 4.08
     },
@@ -2478,10 +2478,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 1.53,
+      "previous_price": 2.04,
       "current_price": 2.04,
-      "change_percent": 33.33,
-      "alarm": "🔥 Fiyat alarmı",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 4.08
     },
     {
@@ -2510,11 +2510,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 112.4,
-      "current_price": 112.46,
-      "change_percent": 0.05,
+      "previous_price": 112.46,
+      "current_price": 112.49,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 112.46
+      "total_value": 112.49
     },
     {
       "market_hash_name": "Sticker | apEX (Holo) | Paris 2023",
@@ -2526,11 +2526,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 25.43,
-      "current_price": 25.95,
-      "change_percent": 2.04,
+      "previous_price": 25.95,
+      "current_price": 25.96,
+      "change_percent": 0.04,
       "alarm": null,
-      "total_value": 103.8
+      "total_value": 103.84
     },
     {
       "market_hash_name": "Sticker | apEX (Holo) | Stockholm 2021",
@@ -2542,11 +2542,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 49.33,
-      "current_price": 48.34,
-      "change_percent": -2.01,
+      "previous_price": 48.34,
+      "current_price": 48.35,
+      "change_percent": 0.02,
       "alarm": null,
-      "total_value": 145.02
+      "total_value": 145.05
     },
     {
       "market_hash_name": "Sticker | donk (Champion) | Shanghai 2024",
@@ -2558,10 +2558,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 2.54,
+      "previous_price": 3.05,
       "current_price": 3.05,
-      "change_percent": 20.08,
-      "alarm": "🔥 Fiyat alarmı",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 6.1
     },
     {
@@ -2574,11 +2574,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 138.85,
-      "current_price": 126.2,
-      "change_percent": -9.11,
-      "alarm": "📉 Düşüş",
-      "total_value": 252.4
+      "previous_price": 126.2,
+      "current_price": 126.23,
+      "change_percent": 0.02,
+      "alarm": null,
+      "total_value": 252.46
     },
     {
       "market_hash_name": "Sticker | donk (Glitter) | Shanghai 2024",
@@ -2590,10 +2590,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 29.5,
+      "previous_price": 27.99,
       "current_price": 27.99,
-      "change_percent": -5.12,
-      "alarm": "📉 Düşüş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 27.99
     },
     {
@@ -2606,11 +2606,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 158.17,
-      "current_price": 158.25,
-      "change_percent": 0.05,
+      "previous_price": 158.25,
+      "current_price": 158.3,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 316.5
+      "total_value": 316.6
     },
     {
       "market_hash_name": "Sticker | donk | Budapest 2025",
@@ -2655,10 +2655,10 @@
       "price_as_of": null,
       "price_estimated": false,
       "previous_price": 11.7,
-      "current_price": 11.7,
-      "change_percent": 0.0,
+      "current_price": 11.71,
+      "change_percent": 0.09,
       "alarm": null,
-      "total_value": 23.4
+      "total_value": 23.42
     },
     {
       "market_hash_name": "Tec-9 | Rebel (Minimal Wear)",
@@ -2671,10 +2671,10 @@
       "price_as_of": null,
       "price_estimated": false,
       "previous_price": 7.12,
-      "current_price": 7.12,
-      "change_percent": 0.0,
+      "current_price": 7.13,
+      "change_percent": 0.14,
       "alarm": null,
-      "total_value": 7.12
+      "total_value": 7.13
     },
     {
       "market_hash_name": "UMP-45 | Late Night Transit (Well-Worn)",
@@ -2686,10 +2686,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 8.65,
+      "previous_price": 9.16,
       "current_price": 9.16,
-      "change_percent": 5.9,
-      "alarm": "📈 Yükseliş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 9.16
     },
     {
@@ -2702,11 +2702,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 40.69,
-      "current_price": 39.18,
-      "change_percent": -3.71,
+      "previous_price": 39.18,
+      "current_price": 39.19,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 39.18
+      "total_value": 39.19
     },
     {
       "market_hash_name": "USP-S | PC-GRN (Field-Tested)",
@@ -2718,10 +2718,10 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 8.14,
+      "previous_price": 7.63,
       "current_price": 7.63,
-      "change_percent": -6.27,
-      "alarm": "📉 Düşüş",
+      "change_percent": 0.0,
+      "alarm": null,
       "total_value": 7.63
     },
     {
@@ -2734,11 +2734,11 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 93.58,
-      "current_price": 92.1,
-      "change_percent": -1.58,
+      "previous_price": 92.1,
+      "current_price": 92.13,
+      "change_percent": 0.03,
       "alarm": null,
-      "total_value": 92.1
+      "total_value": 92.13
     },
     {
       "market_hash_name": "Zeus x27 | Electric Blue (Battle-Scarred)",
@@ -2750,9 +2750,9 @@
       "price_label": "CSROI · Steam son 24 saat",
       "price_as_of": null,
       "price_estimated": false,
-      "previous_price": 2.03,
+      "previous_price": 2.04,
       "current_price": 2.04,
-      "change_percent": 0.49,
+      "change_percent": 0.0,
       "alarm": null,
       "total_value": 2.04
     }
